@@ -181,6 +181,30 @@ footer a{color:var(--rose);font-weight:600}
 .modal h4{font-size:.9rem;margin:18px 0 8px}
 .modal ul{padding-left:18px;color:var(--muted)}
 .modal .btn{width:100%;margin-top:22px}
+
+/* MOBILE: texto centralizado, itens em linha única reduzidos */
+@media(max-width:600px){
+  section,.hero .txt,.box2,.cta-final,footer{text-align:center}
+  .lead,.hero .role{margin-inline:auto}
+  .eyebrow{text-align:center}
+  .h2{font-size:clamp(1.6rem,7vw,2rem)}
+  .ctas,.chips,.revnav,.reviews-head{justify-content:center}
+  .ctas{flex-wrap:nowrap;gap:6px}
+  .btn{white-space:nowrap;font-size:clamp(.72rem,3.4vw,.9rem);padding:0 clamp(10px,3.5vw,18px);min-height:44px}
+  .chips{flex-wrap:nowrap;gap:4px}
+  .chip{white-space:nowrap;font-size:clamp(.58rem,2.6vw,.8rem);padding:6px clamp(6px,2vw,10px)}
+  .about blockquote{border-left:0;padding:0;font-size:1.3rem}
+  .timeline li{grid-template-columns:1fr;justify-items:center;gap:6px}
+  .card{align-items:center;text-align:center}.card .top{justify-content:center;gap:6px}
+  .tag,.mode{white-space:nowrap;font-size:clamp(.6rem,2.8vw,.75rem)}
+  .steps{grid-template-columns:1fr 1fr;gap:8px}.step{padding:14px}.step span{font-size:.82rem}
+  .box2 li{flex-direction:column;align-items:center;gap:4px}
+  .box2 li span,.box2 a{white-space:nowrap;font-size:clamp(.72rem,3.4vw,.95rem)}
+  .reviews-head{flex-direction:column;align-items:center}
+  .gscore{white-space:nowrap}
+  .ebook .btn{font-size:.85rem}
+  .award{white-space:nowrap}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -196,15 +220,10 @@ footer a{color:var(--rose);font-weight:600}
   <div class="txt">
     <div class="eyebrow">Psicóloga clínica e neuropsicóloga · Poços de Caldas</div>
     <h1>Junia <span class="sig">Massote</span></h1>
-    <p class="role">Há 16 anos oferecendo escuta, acolhimento e respeito às diferentes histórias. Psicoterapia presencial e online, avaliação neuropsicológica, orientação vocacional e hipnoterapia.</p>
+    <p class="role">16 anos de clínica oferecendo escuta e acolhimento. Atendimento presencial no Centro e online para todo o Brasil.</p>
     <div class="ctas">
       <a class="btn btn-r" data-wa="Olá, Junia! Vim pelo site e gostaria de agendar uma sessão." target="_blank" rel="noopener"><i data-i="cal"></i>Agendar sessão</a>
       <a class="btn" href="#atendimentos">Ver atendimentos</a>
-    </div>
-    <div class="badges">
-      <div class="badge"><span class="ic"><i data-i="clock"></i></span><span><b>16 anos</b>de prática clínica</span></div>
-      <div class="badge"><span class="ic"><i data-i="video"></i></span><span><b>Presencial e online</b>para todo o Brasil</span></div>
-      <a class="badge" href="https://www.instagram.com/psicologajuniamassote/" target="_blank" rel="noopener"><span class="ic"><i data-i="ig"></i></span><span><b>@psicologajuniamassote</b>dicas e conteúdos</span></a>
     </div>
   </div>
   <div class="portrait">
@@ -214,13 +233,6 @@ footer a{color:var(--rose);font-weight:600}
   </div>
 </div></header>
 
-<div class="stats"><div class="wrap">
-  <div><b>16 anos</b><span>de experiência clínica</span></div>
-  <div><b>4,9 ★</b><span>180 avaliações no Google</span></div>
-  <div><b>Melhor de Poços</b><span>2026</span></div>
-  <div><b>Presencial + Online</b><span>no Centro e onde você estiver</span></div>
-</div></div>
-
 <section class="about" id="sobre"><div class="wrap">
   <div>
     <div class="eyebrow">Sobre</div>
@@ -229,10 +241,9 @@ footer a{color:var(--rose);font-weight:600}
     <div class="chips"><span class="chip">Psicanálise</span><span class="chip">Terapia Cognitivo-Comportamental</span><span class="chip">Neuropsicologia</span><span class="chip">Hipnoterapia</span><span class="chip">Atuação integrativa</span></div>
   </div>
   <div>
-    <p>Sou psicóloga e neuropsicóloga, com 16 anos de experiência na prática clínica. Atuo em psicoterapia, avaliação neuropsicológica e orientação vocacional, além de supervisão profissional.</p>
+    <p>Atuo em psicoterapia, avaliação neuropsicológica e orientação vocacional, além de supervisão profissional.</p>
     <p>Tenho formação em Psicanálise, Terapia Cognitivo-Comportamental e Neuropsicologia, com uma atuação clínica integrativa: cada processo é construído a partir da sua história, no seu ritmo.</p>
     <ul class="timeline">
-      <li><span class="ic"><i data-i="award"></i></span><div><b>Melhor de Poços 2026</b><span>Destaque no prêmio Melhor de Poços.</span></div></li>
       <li><span class="ic"><i data-i="mic"></i></span><div><b>Palestrante convidada — Psicologia Anhanguera</b><span>“Psi Convida”, 2026: experiências da prática clínica com estudantes de Psicologia.</span></div></li>
       <li><span class="ic"><i data-i="users"></i></span><div><b>Supervisão e orientação profissional</b><span>Apoio a psicólogos e estudantes em documentação, gestão da prática clínica e formação continuada.</span></div></li>
       <li><span class="ic"><i data-i="shield"></i></span><div><b>Atendimento particular e por convênios</b><span>Consulte a disponibilidade para o seu plano.</span></div></li>
